@@ -1,5 +1,5 @@
-github.com/bsv-blockchain/go-bt/v2 v2.7.7 h1:k8dklzgk7rl6tZjS29mTdZ1hYWE0/LPRXmZPJsAbiNo=
-github.com/bsv-blockchain/go-bt/v2 v2.7.7/go.mod h1:mUyiXeb6TOIiTWJxun2xiQP1m02Ts2HYsJA2Ogky/eQ=
+github.com/bsv-blockchain/go-bt/v2 v2.7.8 h1:OvdgarAKBqi0221qS0tnFBnXgxvsobpuSn9GgUakDlE=
+github.com/bsv-blockchain/go-bt/v2 v2.7.8/go.mod h1:cLvLQbS68sNZg825InyEAuV5CWS0ntqWp3R/wPagHSw=
 github.com/dolthub/maphash v0.1.0 h1:bsQ7JsF4FkkWyrP3oCnFJgrCUAFbFf3kOl4L/QxPDyQ=
 github.com/dolthub/maphash v0.1.0/go.mod h1:gkg4Ch4CdCDu5h6PMriVLawB7koZ+5ijb9puGMV50a4=
 github.com/dolthub/swiss v0.2.1 h1:gs2osYs5SJkAaH5/ggVJqXQxRXtWshF6uE0lgR/Y3Gw=
